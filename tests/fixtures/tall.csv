@@ -1,0 +1,6 @@
+hospital_name,last_updated_on,version,hospital_location,hospital_address,license_number|TX,"To the best of its knowledge and belief, the hospital has included all applicable standard charge information in accordance with the requirements of 45 CFR 180.50, and the information encoded is true, accurate, and complete as of the date indicated."
+Test General Hospital,2026-01-01,2.2.0,Test General Hospital,"123 Main St, Austin, TX 78701",12345,true
+description,code|1,code|1|type,code|2,code|2|type,setting,billing_class,modifiers,standard_charge|gross,standard_charge|discounted_cash,payer_name,plan_name,standard_charge|negotiated_dollar,standard_charge|negotiated_percentage,standard_charge|negotiated_algorithm,estimated_amount,standard_charge|methodology,standard_charge|min,standard_charge|max,additional_generic_notes
+CT HEAD W/O CONTRAST,0350,RC,70450,CPT,outpatient,facility,,2500.00,1250.00,Aetna,PPO,900.50,,,,fee schedule,900.50,1125,
+CT HEAD W/O CONTRAST,0350,RC,70450,CPT,outpatient,facility,,2500.00,1250.00,BCBS Texas,HMO,,45,,1125.00,percent of total billed charges,900.50,1125,
+ED VISIT LEVEL 5,99285,CPT,,,both,facility,,3000,1500,,,,,,,,,,

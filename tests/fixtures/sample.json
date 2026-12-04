@@ -1,0 +1,35 @@
+{
+  "hospital_name": "Test General Hospital",
+  "last_updated_on": "2026-01-01",
+  "version": "2.2.0",
+  "hospital_address": ["123 Main St, Austin, TX 78701"],
+  "license_information": {"license_number": "12345", "state": "TX"},
+  "affirmation": {"affirmation": "To the best of its knowledge and belief...", "confirm_affirmation": true},
+  "standard_charge_information": [
+    {
+      "description": "CT HEAD W/O CONTRAST",
+      "code_information": [{"code": "0350", "type": "RC"}, {"code": "70450", "type": "CPT"}],
+      "standard_charges": [
+        {
+          "setting": "outpatient",
+          "billing_class": "facility",
+          "gross_charge": 2500.00,
+          "discounted_cash": 1250.00,
+          "minimum": 900.50,
+          "maximum": 1125,
+          "payers_information": [
+            {"payer_name": "Aetna", "plan_name": "PPO", "standard_charge_dollar": 900.50, "methodology": "fee schedule"},
+            {"payer_name": "BCBS Texas", "plan_name": "HMO", "standard_charge_percentage": 45, "estimated_amount": 1125.00, "methodology": "percent of total billed charges"}
+          ]
+        }
+      ]
+    },
+    {
+      "description": "ED VISIT LEVEL 5",
+      "code_information": [{"code": "99285", "type": "CPT"}],
+      "standard_charges": [
+        {"setting": "both", "billing_class": "facility", "gross_charge": 3000, "discounted_cash": 1500}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+[
+  {
+    "hospital": "Dell Seton Medical Center at The University of Texas",
+    "city": "Austin",
+    "status": "ok",
+    "mrf_url": "https://healthcare.ascension.org/-/media/project/ascension/healthcare/price-transparency-files/tx-csv/741109643-1093810327_ascension-seton_standardcharges.csv",
+    "files": [
+      "raw/dell-seton-medical-center-at-the-university-of-texas/741109643-1093810327_ascension-seton_standardcharges.csv"
+    ],
+    "sha256": "eb66cf17ab118e084adbce5b24fec842cdd4e09fd7dca08af6cdcb8411c38a23",
+    "bytes": 227780628,
+    "downloaded_at": "2026-12-03T22:37:23+00:00",
+    "error": null
+  },
+  {
+    "hospital": "Ascension Seton Medical Center Austin",
+    "city": "Austin",
+    "status": "ok",
+    "mrf_url": "https://healthcare.ascension.org/-/media/project/ascension/healthcare/price-transparency-files/tx-csv/741109643-1164526786_ascension-seton_standardcharges.csv",
+    "files": [
+      "raw/ascension-seton-medical-center-austin/741109643-1164526786_ascension-seton_standardcharges.csv"
+    ],
+    "sha256": "e769cde91f53710f53506252a4d5d5cf8b018a1df0ec772ae688a3ca98f3536f",
+    "bytes": 257412838,
+    "downloaded_at": "2026-12-03T22:37:52+00:00",
+    "error": null
+  },
+  {
+    "hospital": "Dell Children's Medical Center",
+    "city": "Austin",
+    "status": "ok",
+    "mrf_url": "https://healthcare.ascension.org/-/media/project/ascension/healthcare/price-transparency-files/tx-csv/741109643-1447355771_ascension-seton_standardcharges.csv",
+    "files": [
+      "raw/dell-children-s-medical-center/741109643-1447355771_ascension-seton_standardcharges.csv"
+    ],
+    "sha256": "44fd1aca6fc1057e6e8250cf3c3f94e1333e4a5af69252c081ecbf18e8ba5f2b",
+    "bytes": 193048994,
+    "downloaded_at": "2026-12-03T22:38:15+00:00",
+    "error": null
+  }
+]
