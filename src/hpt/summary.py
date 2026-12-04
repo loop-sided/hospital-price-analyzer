@@ -46,7 +46,7 @@ def connect(processed_dir: Path) -> duckdb.DuckDBPyConnection:
 
 
 def total_rows(con: duckdb.DuckDBPyConnection) -> int:
-    return con.sql(f"SELECT count(*) FROM {TABLE}").fetchone()[0]
+    return con.execute(f"SELECT count(*) FROM {TABLE}").fetchall()[0][0]
 
 
 def overview(con: duckdb.DuckDBPyConnection) -> pd.DataFrame:
@@ -83,13 +83,13 @@ def price_distribution(con: duckdb.DuckDBPyConnection) -> pd.DataFrame:
     """Price distributions. Expect heavy right skew: medians matter more than means here."""
     rows = []
     for col in PRICE_COLUMNS:
-        stats = con.sql(
+        stats = con.execute(
             f"""
             SELECT count({col}), avg({col}), min({col}),
                    quantile_cont({col}, [0.01, 0.25, 0.5, 0.75, 0.99]), max({col})
             FROM {TABLE}
             """
-        ).fetchone()
+        ).fetchall()[0]  # read to the end: DuckDB 2 blocks the connection until a result is fully fetched
         count, mean, low, quantiles, high = stats
         rows.append([col, count, mean, low, *(quantiles or [None] * 5), high])
     columns = ["column", "count", "mean", "min", "1%", "25%", "50%", "75%", "99%", "max"]

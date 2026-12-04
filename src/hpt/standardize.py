@@ -101,7 +101,8 @@ def resolve_codes(raw: pd.DataFrame) -> tuple[pd.Series, pd.Series, pd.Series]:
     billing_code = pd.Series(np.where(has_code, code_arr[rows, best], None), index=index, dtype="string")
     code_type = pd.Series(np.where(has_code, type_arr[rows, best], None), index=index, dtype="string")
 
-    tagged = (types.fillna("?") + ":" + codes).to_numpy(dtype=object)
+    # copy=True: under pandas 3 copy-on-write, to_numpy() may return a read-only view.
+    tagged = (types.fillna("?") + ":" + codes).to_numpy(dtype=object, copy=True)
     tagged[rows, best] = None
     additional = pd.Series(
         [";".join(t for t in row if isinstance(t, str)) for row in tagged],
