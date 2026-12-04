@@ -1,5 +1,7 @@
 # Hospital Price Analyzer
 
+[![tests](https://github.com/loop-sided/hospital-price-analyzer/actions/workflows/tests.yml/badge.svg)](https://github.com/loop-sided/hospital-price-analyzer/actions/workflows/tests.yml)
+
 How much do Texas hospitals actually charge, and how much does the price for the
 same service vary by hospital and by insurer?
 
